@@ -1,128 +1,52 @@
+[![SOLVYN7 · Independent product studio](./readme-banner-light.png)](https://solvyn7.vercel.app/)
+
 # SOLVYN7
 
-> We build products. Then we build yours.
+**We build products that make everyday decisions clearer. We help other teams ship theirs.**
 
-A product studio that builds and owns its own software, and helps other teams ship theirs — fixed price, written scope, you own the code.
+We’re an independent software product studio. We build and operate our own products and work with founders and small teams on fixed-price software projects.
 
-[![CI](https://github.com/solvyn7/solvyn7/actions/workflows/ci.yml/badge.svg)](https://github.com/solvyn7/solvyn7/actions/workflows/ci.yml)
-[![TypeScript Strict](https://img.shields.io/badge/TypeScript-Strict-blue?logo=typescript)](https://www.typescriptlang.org/)
-[![Next.js App Router](https://img.shields.io/badge/Next.js-App%20Router-black?logo=nextdotjs)](https://nextjs.org/)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind-CSS-06B6D4?logo=tailwind-css)](https://tailwindcss.com/)
-[![MongoDB](https://img.shields.io/badge/MongoDB-Atlas-47A248?logo=mongodb)](https://www.mongodb.com/)
+[![Website](https://img.shields.io/badge/Website-AE3815?style=for-the-badge)](https://solvyn7.vercel.app/)
+[![GitHub](https://img.shields.io/badge/GitHub-22211E?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Solvyn7)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-22211E?style=for-the-badge)](https://www.linkedin.com/company/solvyn7)
+[![X](https://img.shields.io/badge/X-22211E?style=for-the-badge&logo=x&logoColor=white)](https://x.com/solvyn7labs)
+[![YouTube](https://img.shields.io/badge/YouTube-22211E?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@solvyn7-123?si=ycz9IgxKiGLd9FqA)
+[![Discord](https://img.shields.io/badge/Discord-22211E?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/uJxSgYCC7)
 
----
+## What we’re building
 
-## About
+| Product | What it helps you do | Explore |
+| --- | --- | --- |
+| **Workup** | Find freelance and contract leads in one inbox. See which of your rules a listing meets and what the source left unanswered before you decide to apply. | [Visit Workup](https://useworkup.com/) · [Read the case study](https://solvyn7.vercel.app/products/workup/case-study) |
+| **LeanLoop** | See what each successful AI task costs, so you can compare the workflows you run. | [Coming soon](https://solvyn7.vercel.app/products#leanloop) |
+| **Keelix** | See what an AI-built app exposes before you share or release it. | [Coming soon](https://solvyn7.vercel.app/products#keelix) |
 
-**SOLVYN7** (all caps, with the 7) is an independent product studio. We build our own products and we build software for other teams at fixed prices.
+## What we build with teams
 
-Our products are proof for our services. Our services fund our products. We tell this story honestly.
+We take on focused projects where the scope and deliverables can be agreed up front.
 
-- **Mission:** Build our own products and help other teams ship theirs.
-- **Vision:** A known studio with several profitable products.
-- **Personality:** Premium, playful, calm, bold.
-- **Voice:** We. US English. Plain and precise. No empty adjectives.
+- **Design and prototyping** for brands, interfaces, and workflows that need testing before development.
+- **Web, Android, and desktop development** for marketing sites, customer-facing products, and internal tools.
+- **AI and workflow integrations** that connect existing tools and give your team a clear place to review the output.
+- **Launch and ongoing support** for shipping an agreed release, documenting it, and improving it after handoff.
 
-## Our Products (Endorsed Brand)
+[Explore services](https://solvyn7.vercel.app/services) · [Compare packages](https://solvyn7.vercel.app/pricing)
 
-Products lead. SOLVYN7 sits behind with a small endorsement line: **"A SOLVYN7 company."**
+## How we work
 
-| Product | What it is | Status | Early access |
-|---|---|---|---|
-| **Workup** | The freelance lead inbox that explains every match. Brings listings from several sources into one feed, scores each against your skills and dealbreakers, and drafts proposals from your portfolio. | Coming soon, early access | [Early access](https://workup123.vercel.app/) |
-| **LeanLoop** | Know what every successful task cost. AI efficiency and agent optimization for developers and companies running AI agents. | Coming soon, early access | Early access soon |
-| **Keelix** | Find what your builder left open. AI-app security for builders shipping AI-generated apps. | Coming soon, early access | Early access soon |
+1. **Define the job.** We agree on who the software serves, what the first release needs to do, and how we’ll know it works.
+2. **Write the scope.** You get deliverables, milestones, and a fixed quote before we start. If the scope changes, we quote the change in writing.
+3. **Review working software weekly.** You can try the build and flag changes while there’s time to act on them.
+4. **Launch and hand it over.** You receive the agreed source code, design files, accounts, and documentation to run what we built.
 
-Each product keeps its own repo, domain, and identity. SOLVYN7 does not host product code.
+[See our process](https://solvyn7.vercel.app/process) · [Read the studio journal](https://solvyn7.vercel.app/journal)
 
-## Our Services
+## Get in touch
 
-Fixed-price builds for web, Android, desktop, and AI integrations. No iOS.
+**Have a project in mind?** Tell us who it’s for, what already exists, and what you’d like to ship next. [Start a project](https://solvyn7.vercel.app/start)
 
-| Package | Fits | From | Timeline |
-|---|---|---|---|
-| Landing Page Sprint | One high-quality marketing page | $500 | 5–7 days |
-| Design Sprint | Brand and product design before building | $800 | 1–2 weeks |
-| Product Build | A working web, Android, desktop, or AI product | $2,500 | 3–6 weeks |
-| Product Partner | Ongoing work after launch | $1,000/mo | Monthly |
-
-- 50% to start, 50% on delivery.
-- Fixed price covers the written scope only. Changes get a written change quote.
-- Client owns code, design files, and accounts on final payment.
-- Third-party costs (hosting, app store fees, API usage, domains) paid by the client directly.
-- Free first call. Written quote within three business days.
-
-The Pricing page exists at `/pricing` — direct link only, no navigation links.
-
-## Values
-
-| Value | In practice |
-|---|---|
-| Simplicity | Fewer features, clearer flows. Cut before adding. |
-| Craft | Details matter. We finish what we ship. |
-| Speed | Weekly builds. Small steps beat long silence. |
-| Honesty | We say what is live, what is beta, and what is planned. |
-| Ownership | We own our products. Clients own what we build for them. |
-| Reliability | We keep dates. We say early when a date moves. |
-| Security | Safe defaults. Minimum data. |
-| Transparency | Fixed prices. Written scope. Open process. |
-| Long-term thinking | Clean code, real docs, durable choices. |
-| Customer focus | We start from the user's job, not our features. |
-
-## Tech Stack
-
-| Layer | Choice |
-|---|---|
-| Framework | Next.js (App Router), TypeScript strict |
-| Styling | Tailwind CSS |
-| Database | MongoDB Atlas with Mongoose |
-| Auth | Better Auth |
-| Validation | Zod |
-| Email | Resend |
-| Storage | Vercel Blob |
-| Hosting | Vercel |
-| CI | GitHub Actions (lint, typecheck, test, build) |
-
-## This Repository
-
-```
-solvyn7/
-  README.md           Project README (this repo)
-  docs/               Documentation index and specs
-    01-brand/         Brand strategy, voice, naming, values
-    02-audience/      Personas
-    03-website/       Sitemap, pages, content, SEO
-    04-design/        Design system, UI, visual direction
-    05-products/      Portfolio, case studies
-    06-business/      Services, pricing, operations, legal
-    07-dashboard/     Dashboard requirements and specs
-    08-technical/     Architecture, data models, integrations
-    09-delivery/      Roadmap, testing, deployment
-    10-project/       Decisions log, open questions, placeholders
-  sample/             Design screenshots and wordmarks
-  app/                Next.js App Router (public + admin)
-  components/         UI, site, admin components
-  lib/                DB, auth, email, validation, analytics
-  models/             Mongoose models
-  content/            Static content
-  tests/              Unit, integration, E2E
-  scripts/            Seed scripts
-```
-
-## Status
-
-- **Phase 1B:** Public website staging approved.
-- **Phase 1C:** Private dashboard in development.
-- **Phase 1D:** Launch pending roadmap approval.
-
-No dates are promised publicly. Detailed scope and dates are owner-approved only.
-
-## Get in Touch
-
-- **Services:** Start a Project form → we reply within one business day.
-- **Products:** Join early access from the product pages above.
-- **Press/Partners:** Contact form, topic "Partnership."
+**Have product feedback or a partnership idea?** [Send us a message](https://solvyn7.vercel.app/contact) or [join us on Discord](https://discord.gg/uJxSgYCC7).
 
 ---
 
-*SOLVYN7 — we build products. Then we build yours.*
+**SOLVYN7** · Independent product studio · [Website](https://solvyn7.vercel.app/) · [GitHub repositories](https://github.com/orgs/Solvyn7/repositories)
